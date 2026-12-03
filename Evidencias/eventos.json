@@ -970,5 +970,697 @@
   {
     "timestamp": "2026-12-01T13:48:23+00:00",
     "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:16+00:00",
+    "event": "face_detected"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:16+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:18+00:00",
+    "event": "punho"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:19+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:20+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:20+00:00",
+    "event": "punho"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:21+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:21+00:00",
+    "event": "punho"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:22+00:00",
+    "event": "punho"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:23+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:24+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:25+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:27+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:29+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:31+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:31+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:32+00:00",
+    "event": "polegar_cima"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:32+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:34+00:00",
+    "event": "face_lost"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:35+00:00",
+    "event": "polegar_cima"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:35+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:36+00:00",
+    "event": "face_detected"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:37+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:40+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:40+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:41+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:41+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:42+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:42+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:42+00:00",
+    "event": "polegar_cima"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:43+00:00",
+    "event": "face_lost"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:44+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:44+00:00",
+    "event": "face_detected"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:45+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:46+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:47+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:47+00:00",
+    "event": "face_lost"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:47+00:00",
+    "event": "face_detected"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:47+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:48+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:48+00:00",
+    "event": "face_lost"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:49+00:00",
+    "event": "face_detected"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:49+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:49+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:50+00:00",
+    "event": "face_lost"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:51+00:00",
+    "event": "face_detected"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:51+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:52+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:53+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:54+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:54+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:55+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:55+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:56+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:56+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:57+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:58+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:58+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:59+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:59+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:11:59+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:00+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:00+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:00+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:01+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:01+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:01+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:02+00:00",
+    "event": "polegar_cima"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:02+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:02+00:00",
+    "event": "punho"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:02+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:03+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:03+00:00",
+    "event": "punho"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:03+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:04+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:05+00:00",
+    "event": "punho"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:06+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:07+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:09+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:10+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:11+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:12+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:12+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:13+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:13+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:13+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:14+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:14+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:15+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:15+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:16+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:16+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:17+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:17+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:18+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:18+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:19+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:19+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:20+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:20+00:00",
+    "event": "polegar_cima"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:20+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:21+00:00",
+    "event": "polegar_cima"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:22+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:22+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:22+00:00",
+    "event": "polegar_cima"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:23+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:24+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:24+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:25+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:25+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:25+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:25+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:26+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:26+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:27+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:28+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:28+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:30+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:31+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:32+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:33+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:33+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:33+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:33+00:00",
+    "event": "polegar_cima"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:34+00:00",
+    "event": "polegar_cima"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:35+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:35+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:37+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:37+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:38+00:00",
+    "event": "polegar_cima"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:38+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:38+00:00",
+    "event": "apontar"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:39+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:39+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:40+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:40+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:40+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:40+00:00",
+    "event": "punho"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:41+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:41+00:00",
+    "event": "polegar_cima"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:41+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:41+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:41+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:42+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:42+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:42+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:43+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:44+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:44+00:00",
+    "event": "polegar_cima"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:44+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:45+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:45+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:45+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:46+00:00",
+    "event": "face_lost"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:46+00:00",
+    "event": "face_detected"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:46+00:00",
+    "event": "face_lost"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:46+00:00",
+    "event": "face_detected"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:46+00:00",
+    "event": "polegar_cima"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:46+00:00",
+    "event": "cabeca_virada"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:47+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:47+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:47+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:48+00:00",
+    "event": "palma_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:48+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:48+00:00",
+    "event": "face_lost"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:48+00:00",
+    "event": "face_detected"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:48+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:49+00:00",
+    "event": "piscadela"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:49+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:50+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:50+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:51+00:00",
+    "event": "boca_aberta"
+  },
+  {
+    "timestamp": "2026-12-03T18:12:51+00:00",
+    "event": "boca_aberta"
   }
 ]

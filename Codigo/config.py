@@ -14,7 +14,8 @@ MODEL_DIR = BASE_DIR / "modelos"
 FACE_MODEL = MODEL_DIR / "face_landmarker.task"
 HAND_MODEL = MODEL_DIR / "hand_landmarker.task"
 
-SPRITE_PATH = PROJECT_DIR / "Sprites" / "avatar.png"
+SPRITE_DIR = PROJECT_DIR / "Sprites"
+SPRITE_PATH = SPRITE_DIR / "idle.png"
 EVIDENCE_DIR = PROJECT_DIR / "Evidencias"
 
 # Um evento só é confirmado depois de aparecer este número de frames seguidos.
